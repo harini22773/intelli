@@ -1,0 +1,41 @@
+Metadata-Version: 2.4
+Name: intelli
+Version: 0.1.0
+Author-email: Rami <rami.awar.ra@gmail.com>, Anthony <antounmalkoun@gmail.com>
+Requires-Python: <3.12,>=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi==0.105.0
+Requires-Dist: uvicorn[standard]<1.0.0,>=0.21.1
+Requires-Dist: psycopg2-binary<3.0.0,>=2.9.9
+Requires-Dist: pymysql<2.0.0,>=1.1.1
+Requires-Dist: cryptography<41.0.0,>=40.0.2
+Requires-Dist: sqlalchemy[asyncio]<3.0.0,>=2.0.27
+Requires-Dist: rapidfuzz<4.0.0,>=3.0.0
+Requires-Dist: psycopg[pool]<4.0.0,>=3.1.9
+Requires-Dist: pydantic==2.9.*
+Requires-Dist: openai<2.0.0,>=1.11.0
+Requires-Dist: python-multipart<=0.0.12,>=0.0.9
+Requires-Dist: aiosqlite<1.0.0,>=0.20.0
+Requires-Dist: alembic<2.0.0,>=1.13.1
+Requires-Dist: pydantic-settings<3.0.0,>=2.2.1
+Requires-Dist: asyncpg<1.0.0,>=0.29.0
+Requires-Dist: jinja2<4.0.0,>=3.1.3
+Requires-Dist: pytest-asyncio<1.0.0,>=0.23.6
+Requires-Dist: langchain==0.3.*
+Requires-Dist: langgraph==0.2.*
+Requires-Dist: langsmith<1.0.0,>=0.1.57
+Requires-Dist: langchain-openai==0.2.*
+Requires-Dist: mirascope==1.6.*
+Requires-Dist: tenacity<9.0.0,>=8.2.3
+Requires-Dist: pandas<3.0.0,>=2.2.2
+Requires-Dist: pyreadstat<2.0.0,>=1.2.7
+Requires-Dist: sentry-sdk[fastapi]<3.0.0,>=2.8.0
+Requires-Dist: snowflake-sqlalchemy<2.0.0,>=1.6.1
+Requires-Dist: openpyxl<4.0.0,>=3.1.5
+Requires-Dist: deepeval<1.0.0,>=0.21.55
+Requires-Dist: pyodbc<6.0.0,>=5.1.0
+Requires-Dist: posthog<4.0.0,>=3.6.6
+Requires-Dist: langchain-core==0.3.*
+Requires-Dist: langchain-community==0.3.*
+
+# Intelli Backend
